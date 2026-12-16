@@ -1,43 +1,52 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nageswararaokakarapathi"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=nageswararaokakarapathi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=nageswararaokakarapathi&mode=dark&v=2026-11-11" width="100%" alt="Durga nageswararao kakaraparthi's repositories as a metro map, one line per language" />
-</picture></a>
-
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=nageswararaokakarapathi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=nageswararaokakarapathi&mode=dark&v=2026-11-11" width="100%" alt="About Durga nageswararao kakaraparthi: M.Sc. Statistics | Aspiring Data Analyst · Skilled in SQL, Python, Power BI, Tableau, and Excel. · Passionate about transforming raw data into business" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
+  <img alt="Durga nageswararao kakaraparthi: M.Sc. Statistics | Aspiring Data Analyst
+Skilled in SQL, Python, Power BI, Tableau, and Excel.
+Passionate about transforming raw data into business. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
+</p>
 
-<a href="https://github.com/Nageswararaokakarapathi/LogiPulse-End-to-End-Data-Engineering-Analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=0&r=LogiPulse-End-to-End-Data-Engineering-Analytics&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=0&r=LogiPulse-End-to-End-Data-Engineering-Analytics&mode=dark&v=2026-11-11" width="49%" alt="LogiPulse-End-to-End-Data-Engineering-Analytics: End-to-End Logistics Data Engineering &amp; Analytics Platform using Python, SQL, PySpark, Azure Data Factory, Data Warehouse, and Power BI." /></picture></a> <a href="https://github.com/Nageswararaokakarapathi/Customer-Churn-Analytics-Retention-Strategy"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=1&r=Customer-Churn-Analytics-Retention-Strategy&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=1&r=Customer-Churn-Analytics-Retention-Strategy&mode=dark&v=2026-11-11" width="49%" alt="Customer-Churn-Analytics-Retention-Strategy: End-to-End Customer Churn Analytics solution using Python, Statistics, Machine Learning, and Power BI to identify churn drivers, predict customer risk, analyze revenue impact, and develop data-driven retention strategies." /></picture></a>
-<a href="https://github.com/Nageswararaokakarapathi/Ecommerce-Business-Intelligence-Analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=2&r=Ecommerce-Business-Intelligence-Analytics&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=2&r=Ecommerce-Business-Intelligence-Analytics&mode=dark&v=2026-11-11" width="49%" alt="Ecommerce-Business-Intelligence-Analytics: End-to-end business intelligence analysis of e-commerce transactions using Python, focusing on revenue optimization, customer intelligence, marketing effectiveness, and executive decision-making." /></picture></a> <a href="https://github.com/Nageswararaokakarapathi/ecommerce-powerbi-dashboard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=3&r=ecommerce-powerbi-dashboard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=nageswararaokakarapathi&i=3&r=ecommerce-powerbi-dashboard&mode=dark&v=2026-11-11" width="49%" alt="ecommerce-powerbi-dashboard: Interactive Power BI dashboard analyzing sales performance, customer activity, product contribution, and order fulfillment metrics." /></picture></a>
+<p align="center"><b>Durga nageswararao kakaraparthi</b> · M.Sc. Statistics | Aspiring Data Analyst
+Skilled in SQL, Python, Power BI, Tableau, and Excel.
+Passionate about transforming raw data into business .</p>
+<p align="center"><a href="https://linkedin/"><img src="./assets/links/website.svg" alt="linkedin" height="28"></a> <a href="mailto:nageswarkakaraparthi@gmail.com"><img src="./assets/links/email.svg" alt="nageswarkakaraparthi@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/durganageswararao"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
+#### Signal
+
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=nageswararaokakarapathi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=nageswararaokakarapathi&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, HTML, Python, PowerShell, Batchfile, CSS" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="The last 365 days as a seismograph: 138 contributions on 25 active days, biggest hyperfocus episode 2 days and 19 contributions. Longest streak 4 days, 0 stars, 1 followers, 2 years on GitHub. Languages: Jupyter Notebook 97%, HTML 2%, Python 0%, TypeScript 0%, CSS 0%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
+</p>
 
+<details>
+<summary><sub>Reading the signal</sub></summary>
+
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 2 days and logged 19 contributions.
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Tue).
+- **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
+- **Dopamine by source:** language share by bytes across public repositories.
+- **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
+
+<sub>ADHD isn’t a shortage of attention. Attention goes where interest is, and when it gets there it locks on hard. Artwork: original animated SVG, generated by README Templates · template: ADHD. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+#### Open tabs
+
+- `TAB 01` **[LogiPulse-End-to-End-Data-Engineering-Analytics](https://github.com/NageswararaoKakaraparthi/LogiPulse-End-to-End-Data-Engineering-Analytics)** · End-to-End Logistics Data Engineering & Analytics Platform using Python, SQL, PySpark, Azure Data Factory, Data Warehouse, and Power BI.  
+  <sub>Python</sub>
+- `TAB 02` **[Customer-Churn-Analytics-Retention-Strategy](https://github.com/NageswararaoKakaraparthi/Customer-Churn-Analytics-Retention-Strategy)** · End-to-End Customer Churn Analytics solution using Python, Statistics, Machine Learning, and Power BI to identify churn drivers, predict customer risk, analyze revenue impact, and develop data-driven retention strategies.  
+  <sub>Jupyter Notebook</sub>
+- `TAB 03` **[Ecommerce-Business-Intelligence-Analytics](https://github.com/NageswararaoKakaraparthi/Ecommerce-Business-Intelligence-Analytics)** · End-to-end business intelligence analysis of e-commerce transactions using Python, focusing on revenue optimization, customer intelligence, marketing effectiveness, and executive decision-making.  
+  <sub>Jupyter Notebook</sub>
+- `TAB 04` **[ecommerce-powerbi-dashboard](https://github.com/NageswararaoKakaraparthi/ecommerce-powerbi-dashboard)** · Interactive Power BI dashboard analyzing sales performance, customer activity, product contribution, and order fulfillment metrics.  
+
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=nageswararaokakarapathi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=nageswararaokakarapathi&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
 </picture>
-
-<a href="https://github.com/nageswararaokakarapathi">GitHub</a> · <a href="https://Linkedin">Website</a>
-
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nageswararaokakarapathi">GitSkins</a></sub>
-
-<!--
-**NageswararaoKakaraparthi/NageswararaoKakaraparthi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
