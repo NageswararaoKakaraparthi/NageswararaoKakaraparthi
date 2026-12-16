@@ -10,7 +10,7 @@ Passionate about transforming raw data into business. Cinematic title card: a ca
 <p align="center"><b>Durga nageswararao kakaraparthi</b> · M.Sc. Statistics | Aspiring Data Analyst
 Skilled in SQL, Python, Power BI, Tableau, and Excel.
 Passionate about transforming raw data into business .</p>
-<p align="center"><a href="https://linkedin/"><img src="./assets/links/website.svg" alt="linkedin" height="28"></a> <a href="mailto:nageswarkakaraparthi@gmail.com"><img src="./assets/links/email.svg" alt="nageswarkakaraparthi@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/durganageswararao"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<p align="center"><a href="https://nageswararaokakaraparthi.github.io/Portfolio-/"><img src="./assets/links/website.svg" alt="nageswararaokakaraparthi.github.io" height="28"></a> <a href="mailto:nageswarkakaraparthi@gmail.com"><img src="./assets/links/email.svg" alt="nageswarkakaraparthi@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/durganageswararao"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
 #### Signal
 
